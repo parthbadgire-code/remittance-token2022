@@ -1,0 +1,20 @@
+<html><body style="background:#0d1117;color:#c9d1d9;font:14px/1.5 Menlo,monospace;padding:24px;width:1000px">
+<div style="color:#8b949e">$ cargo test --workspace</div>
+<pre style="margin:8px 0">     Running tests/cpi_guard_delegate_litesvm.rs (delegated_transfer_agent)
+
+running 1 test
+test delegated_agent_transfer_works_unmodified_after_cpi_guard_enabled ... <span style="color:#3fb950">ok</span>
+
+test result: <span style="color:#3fb950">ok</span>. 1 passed; 0 failed; 0 ignored; finished in 0.06s
+
+     Running tests/lifecycle_litesvm.rs (remittance_sdk)
+
+running 5 tests
+test v1_mint_extension_stack_sizing_ordering_and_self_metadata ... <span style="color:#3fb950">ok</span>
+test v1_mint_decommission_closes_mint_when_supply_zero ... <span style="color:#3fb950">ok</span>
+test v1_default_frozen_kyc_individual_thaw_and_dynamic_epoch_fee_transfer ... <span style="color:#3fb950">ok</span>
+test v2_permanent_delegate_cannot_seize_once_sanctioned_balance_enters_confidential_pool ... <span style="color:#3fb950">ok</span>
+test v2_reissued_mint_permanent_delegate_seizure_and_full_confidential_lifecycle ... <span style="color:#3fb950">ok</span>
+
+test result: <span style="color:#3fb950">ok</span>. 5 passed; 0 failed; 0 ignored; finished in 4.14s</pre>
+</body></html>
