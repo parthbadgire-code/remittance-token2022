@@ -2,8 +2,6 @@
 
 Production-oriented Solana **SPL Token-2022** architecture for a regulated cross-border remittance stablecoin (`rUSD`). The workspace models both the initial compliant issuance (**V1**) and a re-issued confidential + seizable issuance (**V2**), accompanied by an on-chain **Delegated Transfer Agent** program verified under **`CpiGuard`**, and an in-depth protocol & cryptographic analysis of the interaction between **`PermanentDelegate`** and **Twisted ElGamal Confidential Balances**.
 
-![All Workspace Tests Passing](assets/tests-passing.png)
-
 ---
 
 ## Architecture Overview
